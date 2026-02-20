@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');@import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+    background-image: linear-gradient(to bottom, #ffffff, #000000);
+}
+
+header {
+  width: 100vw;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: rgb(255, 255, 255);
+}
+#logo {
+  width: 10vw;
+  height: auto;
+}
+.navegacao {
+  display: flex;
+  width: 70vw;
+  height: 6vh;
+  background-color: rgb(255, 166, 0);
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  list-style-type: none;
+   font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+
+ 
+}
+
+main {
+  width: 100vw;
+  height: 80vh;
+
+  display: flex;
+  
+}
+
+section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50vw;
+  height: 40vh;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 12vh;
+
+}
+.titulo{
+  font-family: "Tilt Warp", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  color: white;
+    
+}
+.subtitulo{
+     font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+    font-weight: 400;
+
+}
+aside {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50vw;
+  height: 40vh;
+  flex-direction: column;
+  margin-top: 25vh;
+}
+#hamburger {
+  width: 700px;
+  height: auto;
+  animation: flutuar 0.5s ease-in-out infinite alternate;
+  animation: girar 3s linear infinite;
+}
+
+  
+
+@keyframes flutuar {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-20px); } /* Move para cima */
+}
+@keyframes girar {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); } /* Dá uma volta completa */
+}
+footer{
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    width: 90vw;
+    color: white;
+    margin-left: 6vw;
+     font-family: "Roboto Flex", sans-serif;
+  font-optical-sizing: auto;
+    font-weight: 400;
+
+   
+}
